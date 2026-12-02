@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft outer squircle glow -->
+    <path android:pathData="M54,8 C84,8 100,24 100,54 C100,84 84,100 54,100 C24,100 8,84 8,54 C8,24 24,8 54,8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="14"
+                android:startY="14"
+                android:endX="94"
+                android:endY="94">
+                <item android:offset="0.0" android:color="#FF0EA5E9" />
+                <item android:offset="0.5" android:color="#FF6366F1" />
+                <item android:offset="1.0" android:color="#FFA855F7" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner frosted dark glass prism -->
+    <path
+        android:pathData="M54,14 C80,14 94,28 94,54 C94,80 80,94 54,94 C28,94 14,80 14,54 C14,28 28,14 54,14 Z"
+        android:fillColor="#D9090E1C" />
+
+    <!-- Specular glass rim highlight -->
+    <path
+        android:pathData="M54,14 C80,14 94,28 94,54 C94,80 80,94 54,94 C28,94 14,80 14,54 C14,28 28,14 54,14 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#66FFFFFF"
+        android:fillColor="#00000000" />
+
+    <!-- Neural C-orbit ring -->
+    <path
+        android:pathData="M71,39 A22,22 0 1,0 71,69"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="30"
+                android:startY="30"
+                android:endX="74"
+                android:endY="74">
+                <item android:offset="0.0" android:color="#FF38BDF8" />
+                <item android:offset="1.0" android:color="#FFC084FC" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Central AI 4-point star spark -->
+    <path android:pathData="M61,39 C61,49 65,54 75,54 C65,54 61,59 61,69 C61,59 57,54 47,54 C57,54 61,49 61,39 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="47"
+                android:startY="39"
+                android:endX="75"
+                android:endY="69">
+                <item android:offset="0.0" android:color="#FFFFFFFF" />
+                <item android:offset="1.0" android:color="#FF7DD3FC" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Tiny orbital node -->
+    <path
+        android:pathData="M75,34 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0"
+        android:fillColor="#FF38BDF8" />
+</vector>

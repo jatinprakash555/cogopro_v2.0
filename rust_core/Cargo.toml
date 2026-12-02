@@ -1,0 +1,18 @@
+[package]
+name = "cogopro_rust"
+version = "2.0.0"
+edition = "2021"
+
+[lib]
+name = "cogopro_rust"
+crate-type = ["staticlib"]
+
+[dependencies]
+jni = "0.21"
+
+[profile.release]
+opt-level = 3
+lto = false
+codegen-units = 1
+panic = "abort"
+strip = false
